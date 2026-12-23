@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/rebuild.py
+!/requirements.txt
+!/sid_report.py
+!/sid_report.html
+!/snapshot.zip
+!/test_rebuild.py

@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家电提示音 · SID 试听与数据报告</title>
+<style>
+:root{--ink:#153b3b;--muted:#59716f;--paper:#f4f7f6;--line:#d8e4e0;--accent:#006d60;--mint:#e2f4ee;--blue:#588da4;--gold:#c99c53;--radius:14px;color-scheme:light}
+*{box-sizing:border-box}
+body{font:14px/1.55 system-ui,"Microsoft YaHei","PingFang SC",sans-serif;background:var(--paper);color:var(--ink);margin:0;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+a{color:var(--accent);text-underline-offset:3px}
+button,input,select{font:inherit;line-height:1.35;border:1px solid #cdded9;border-radius:8px;background:#fff;color:var(--ink);padding:8px 11px;min-width:0}
+select,button{cursor:pointer}button{white-space:nowrap;font-weight:550}
+button:hover:not(:disabled),select:hover{border-color:#74a499;background:#eff9f5}
+button:disabled{cursor:default;opacity:.46}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #8bbfb6;outline-offset:2px}
+input[type=search]{width:100%;padding:10px 12px}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2vw,27px);letter-spacing:-.04em;line-height:1.25}h2{font-size:19px}
+small,.muted{color:var(--muted);font-size:13px}.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;letter-spacing:0}
+.wrap{max-width:1490px;margin:auto;padding:22px clamp(12px,2.8vw,40px) 28px}
+.row,.between,.tabs,.tools,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.between{justify-content:space-between}.brand{gap:13px}.brand svg{width:45px;height:45px;flex:none}.brand small{display:block;margin-bottom:3px;font-size:12px;letter-spacing:.06em}
+.tabs{border-bottom:1px solid #ccdcd7;gap:21px;margin:20px 0 17px}
+.tabs button{padding:9px 3px 12px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--muted);font-size:15px}
+.tabs button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:700}
+.tabs span{font-size:12px;margin-left:5px;color:inherit;font-weight:500}
+.panel{border:1px solid var(--line);background:white;border-radius:var(--radius)}
+.main{display:grid;grid-template-columns:minmax(265px,295px) minmax(0,1fr);gap:18px;align-items:start}
+.sidebar{position:sticky;top:12px;overflow:hidden;padding:15px 0 0}
+.sidePad{padding:0 14px}.sidePad input{margin:10px 0 7px}.sidePad h2{font-size:16px}
+.sidePad .row{gap:6px}.sidePad select{flex:1;width:50%;font-size:13px;padding:7px 4px}
+#sidList{position:relative;overflow:auto;max-height:clamp(275px,calc(100dvh - 343px),900px);padding:6px 7px 10px;scrollbar-width:thin;scrollbar-color:#bbcfc9 transparent;margin-top:5px}
+.entry{display:block;text-align:left;width:100%;background:none;border:1px solid transparent;border-radius:9px;padding:9px 10px;position:relative}
+.entry + .entry{margin-top:2px}.entry small{display:block;font-weight:400;margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.entry .mono{font-size:14px;font-weight:650}.entry .amount{margin-left:auto;font-weight:500;color:var(--muted);font-size:13px}
+.entry[aria-pressed=true]{background:var(--mint);color:#006758;border-color:#add9ce}
+.entry[aria-pressed=true] .amount,.entry[aria-pressed=true] small{color:#146957}
+#narrowSid{display:none}.tiny{font-size:12px;padding:2px 7px;background:#edf3f1;color:#496966;border-radius:5px;white-space:nowrap;font-weight:500}
+.dev{background:#e9f0fb;color:#355e93}.primary{background:#006c5d;border-color:#006c5d;color:white}.primary:hover:not(:disabled){background:#005548;border-color:#005548}
+.subtle{border:0;background:none;color:var(--accent);padding:5px 4px}.pill{padding:4px 9px;font-size:12px;border-radius:7px;background:#e7f4ef;color:#126456}
+#detail{padding:16px 19px 14px}.sid-title{font-size:clamp(20px,2.1vw,25px);font-weight:700;line-height:1.2}
+#devNames{margin-top:7px;overflow-wrap:anywhere;color:#345955}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0}
+.metric{padding-left:15px;border-left:1px solid var(--line)}
+.metric:first-child{padding-left:0;border-left:0}
+.metric b{display:block;font-size:clamp(21px,1.8vw,26px);line-height:1.3;font-weight:680}
+.metric span{color:var(--muted);font-size:13px}
+.meter{display:flex;gap:2px;height:7px;border-radius:5px;overflow:hidden;background:#f2f6f5}
+.meter i{background:var(--accent)}.meter i:nth-child(2){background:var(--blue)}.meter i:nth-child(3){background:var(--gold)}
+.legend{display:flex;align-items:center;flex-wrap:wrap;gap:5px 18px;padding-top:8px;font-size:13px;color:#405f5e}
+.legend span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:3px;background:var(--accent);margin-right:5px}
+.legend span:nth-child(2):before{background:var(--blue)}.legend span:nth-child(3):before{background:var(--gold)}
+#duration{margin-left:auto;font-size:12px}
+.rep{border-top:1px solid #e3ece9;padding-top:12px;margin-top:12px}
+.rep button{background:#f3f9f7;border-color:#bfdcd5;color:#006557;font-size:14px}
+.rep button.primary{color:white;background:#006c5d;border-color:#006c5d}
+.rep button:hover:not(:disabled){background:#deeee9}.rep button.primary:hover:not(:disabled){background:#005548}
+#detail .rep small{font-size:12px}.hint{padding:7px 0 0;font-size:12px;color:var(--muted)}
+#allInfo,#statsHead{padding:16px 19px;margin-bottom:12px}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:12px}.cards b{display:block;font-size:22px}.cards small{display:block}
+#allInfo details{padding-top:7px}summary{cursor:pointer;color:var(--accent)}
+.tools{margin:13px 0 11px;gap:7px}.tools input[type=search]{flex:1 1 150px;padding:8px 10px}
+.tools select{max-width:100%}.tools select,.tools button,.tools input{font-size:13px}
+.player{position:sticky;top:7px;background:#103f40;color:#fff;border-radius:12px;padding:12px 15px;z-index:2;display:flex;align-items:center;gap:8px;flex-wrap:wrap;box-shadow:0 3px 10px #183c3910}
+.player button{color:#f2fffa;background:#205453;border:1px solid #50807e;font-size:13px;padding:7px 9px}
+.player button:hover:not(:disabled){background:#33746c;color:white}
+#playing{flex:1 1 165px;min-width:0;overflow-wrap:anywhere}
+#playing small{display:block;font-size:12px;color:#bcded6}
+#player{height:36px;min-width:200px;flex:1 1 260px;max-width:385px;width:100%}
+.page{padding:12px 0;font-size:13px;color:var(--muted)}
+.page button{font-size:13px;padding:5px 10px}
+.recordings{overflow:hidden}
+article{padding:13px 15px;display:grid;align-items:center;grid-template-columns:minmax(145px,1.24fr) minmax(114px,.9fr) minmax(120px,1.65fr) auto;gap:13px;overflow-wrap:anywhere;background:white}
+article+article{border-top:1px solid #e4ecea}article:hover{background:#fbfdfc}article.focus{background:#e9f7f2;box-shadow:inset 3px 0 var(--accent)}
+article small{display:block;font-size:12px;margin-top:2px}
+article .notes{font-size:13px;color:#345652}
+article b{font-size:14px}article .subtle{font-size:13px;letter-spacing:0;padding:0 0 2px 0}article .role{margin-left:5px;font-weight:500}
+.listen{color:var(--accent);font-size:13px}
+.dual{display:flex;gap:5px;flex-wrap:wrap}
+.dual button{font-size:13px;padding:7px 9px;color:var(--accent)}
+.dual .rawPlay{background:#f6f9fa;color:#345b6b}
+.dual button[aria-pressed=true]{background:#d5eee5;border-color:#85bead;color:#005948}
+#preview{order:4;flex:1 0 100%;min-width:0;border-top:1px solid #35605f;padding-top:9px}
+#preview .row{gap:5px}
+#preview button{padding:5px 10px;font-size:12px}
+#preview button[aria-pressed=true]{background:#cef3e4;color:#0c4a43;border-color:#cef3e4}
+#wave{height:48px;position:relative;margin:8px 0 5px;background:#0b3236;border-radius:5px;overflow:hidden}
+#wave svg,#ranges{position:absolute;width:100%;height:100%;inset:0}
+#wave i{position:absolute;height:100%;top:0}
+#clipRange{background:#56b99d3b;box-shadow:inset 2px 0 #8bdac3,inset -2px 0 #8bdac3}
+#ranges i{background:#f7c7734d}
+#cursor{width:2px;background:#fff;box-shadow:0 0 3px #103f40}
+#preview small{color:#c8e5de;font-size:12px}
+#preview .ev{color:#ffda96}
+#preview .cut{color:#a4f2d9}
+#preview .between{gap:4px 10px}
+#wave path{fill:#d9f6ef}
+.tag{display:inline-block;font-weight:650;line-height:18px;min-width:21px;text-align:center;background:#e0f3ed;color:#006d5c;border-radius:5px;margin-right:6px;font-size:12px;padding:1px 3px}
+.B{background:#e2eff7;color:#285e81}.C{background:#faf0d8;color:#8b581c}.D{background:#f3e8e6;color:#905449}
+.empty{padding:26px 12px;text-align:center;color:var(--muted)}
+.dist{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin:15px 0 8px}
+.dist button{display:block;text-align:left;padding:11px 13px;border-color:#dce8e4;white-space:normal}
+.dist strong{font-size:20px;display:block;margin:3px 0 6px}.dist button[aria-pressed=true]{border-color:var(--accent);background:var(--mint)}
+.dist small{display:block;font-size:12px}.dist .sizeBar{height:5px;border-radius:4px;background:#e2ece9;overflow:hidden;margin-bottom:6px}
+.sizeBar i{height:100%;display:block;background:#288d7c}
+#statTable{overflow:auto;max-height:66vh;scrollbar-width:thin}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;text-align:right}
+td,th{white-space:nowrap;padding:10px 11px;border-bottom:1px solid #e4ece9}
+th{position:sticky;top:0;color:#264b4c;background:#f0f6f4;z-index:1;font-weight:650}
+th button,td button{border:0;background:none;padding:0;color:inherit;font:inherit}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:#fff;box-shadow:1px 0 0 #dce7e3}
+th:first-child{z-index:2;background:#f0f6f4}
+td:nth-child(2),th:nth-child(2){text-align:left}
+td:nth-child(2){max-width:240px;overflow:hidden;text-overflow:ellipsis}
+td button{font-weight:650;color:#006957}tr:hover td{background:#f1f9f6}
+footer{margin:22px 0 0;border-top:1px solid var(--line);padding:15px 3px;display:flex;gap:8px 20px;flex-wrap:wrap;font-size:13px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+@media(max-width:1120px){
+.main{grid-template-columns:255px minmax(0,1fr);gap:13px}
+article{grid-template-columns:1.15fr 1fr auto;gap:5px 9px}article .notes{grid-column:1/3;grid-row:2}article .listen{grid-column:3;grid-row:1/3}
+#player{max-width:none;flex:1 0 100%;order:3}
+.metric{padding-left:10px}.metrics{gap:6px}
+}
+@media(max-width:860px){
+.wrap{padding:15px 12px}.main{display:block}.sidebar{position:static;padding:12px 0;margin-bottom:12px}
+#sidList{display:none}#narrowSid{display:block;width:100%;margin-top:7px;font-weight:600;color:#00695b;background:#f1fbf7}
+.sidePad{display:grid;grid-template-columns:1fr 1fr;gap:7px 8px;padding:0 12px;align-items:center}
+.sidePad>.between,#narrowSid{grid-column:1/-1}#narrowSid,.sidePad input{margin:0}
+.tabs{margin:12px 0;gap:15px}.tabs button{font-size:14px}.tabs span{display:none}
+.cards{grid-template-columns:repeat(3,1fr)}.dist button{padding:9px 7px}
+#detail,#statsHead,#allInfo{padding:13px}.tools{gap:6px}
+.player{padding:10px 12px}
+}
+@media(max-width:550px){
+.dual{flex-direction:column}
+#wave{height:35px}
+#preview .between{font-size:12px}
+.brand{gap:8px}.brand svg{width:36px;height:36px}.brand small{font-size:11px}.wrap>.between>a{display:none}
+.sidePad{display:flex;flex-direction:column;align-items:stretch}.sidePad>.row{flex-wrap:nowrap}
+.metrics{grid-template-columns:repeat(2,1fr);gap:10px;margin:11px 0}.metric:nth-child(3){border:0;padding:0}
+.legend{gap:5px 10px}.legend span{font-size:12px}#duration{margin:0}.rep button{font-size:13px;padding:7px 9px}
+.tools input[type=search],#groupSearch{flex-basis:100%}.tools select{flex:1 1 auto}.player{top:0}
+#playing{flex:1 1 145px;font-size:13px}.player .row{gap:4px}.player button{padding:6px 8px}
+article{grid-template-columns:minmax(0,1fr) auto;gap:5px;padding:12px}article .notes{grid-column:1/-1;grid-row:auto}
+article .listen{grid-column:2;grid-row:1}.dist{grid-template-columns:repeat(2,1fr)}.dist strong{font-size:17px}
+.page{gap:7px}.page .row{gap:5px}.tabs{gap:13px}.tabs button{padding:8px 2px}
+}
+@media(max-height:580px){.player{position:static}}
+</style></head>
+<body><div class="wrap">
+<header class="between">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12" fill="#086e60"/><path d="M10 21v6m7-12v18m7-25v32m7-24v16m7-12v8" fill="none" stroke="#aef0d9" stroke-linecap="round" stroke-width="3.5"/></svg><div><small>开集自定义环境音　/　__VERSION__</small><h1>家电提示音数据报告</h1></div></div>
+<a href="../README.md">数据集使用说明 ↗</a>
+</header>
+<nav class="tabs" aria-label="浏览方式"><button id="toListen">按 SID 试听</button><button id="toStats">SID 统计<span id="nSid"></span></button><button id="toAll">全部录音<span id="nAll"></span></button></nav>
+<section id="statView" hidden>
+<div id="statsHead" class="panel">
+<div class="between"><h2>声音身份分布</h2><button id="export" class="primary">导出当前统计 CSV</button></div>
+<p id="overview" style="margin-top:7px"></p>
+<div class="dist" id="distribution" aria-label="按每个身份的录音数筛选"></div>
+<small>点击区间筛选，再次点击取消。统计按全库候选 SID 计算，D 级隔离录音没有 SID。来源风险组用于排查同源录音，不能证明独立触发。</small>
+</div>
+<div class="tools">
+<input type="search" id="groupSearch" placeholder="搜索 SID、数字编号或设备名" aria-label="搜索统计表">
+<select id="statPart" aria-label="统计分区"><option value="">全部分区</option><option>训练</option><option>验证</option></select>
+<select id="statAB" aria-label="身份条件"><option value="">全部 SID</option><option value="main">含 A+B 录音</option><option value="reserve">仅 C 储备</option><option value="multi">A+B 至少 2 个来源组</option><option value="six">A+B 至少 6 个来源组</option></select>
+<button id="clearStats">重置统计</button>
+</div>
+<div class="between page"><strong id="statCount" aria-live="polite"></strong><span>点击列标题排序，点击 SID 进入试听</span></div>
+<div id="statTable" class="panel"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div><div class="between page" id="statPager"><button id="statPrev">上一页</button><span id="statPage"></span><button id="statNext">下一页</button></div>
+</section>
+<div id="browser" class="main">
+<aside id="sidebar" class="sidebar panel">
+<div class="sidePad"><div class="between"><h2>声音身份</h2><small id="sidCount"></small><button id="sidReset" class="subtle">重置</button></div>
+<input id="sidSearch" type="search" aria-label="查找 SID" placeholder="输入 12、SID_00012 或设备名">
+<div class="row">
+<select id="sidPart" aria-label="身份分区"><option value="">全部分区</option><option>训练</option><option>验证</option></select>
+<select id="sidOrder" aria-label="SID 排序"><option value="id">编号升序</option><option value="size">录音多优先</option><option value="ab">A+B 多优先</option><option value="risk">来源组多优先</option></select>
+</div>
+<select id="narrowSid" aria-label="选择声音身份"></select></div>
+<div id="sidList" aria-label="SID 目录"></div>
+</aside>
+<main style="min-width:0">
+<div id="noSid" class="panel empty" hidden>没有对应的 SID，试试其他编号或设备名。<button class="subtle" id="showAllSid">查看全部 SID</button></div>
+<section id="detail" class="panel">
+<div class="between"><div class="row"><h2 class="sid-title mono" id="sidTitle"></h2><span class="tiny" id="splitLabel"></span><span id="singleton" class="pill" hidden>单例</span></div>
+<div class="row"><button id="prevSid" aria-label="上一个 SID">‹ 上一组</button><button id="nextSid" aria-label="下一个 SID">下一组 ›</button></div></div>
+<div id="devNames"></div><div class="metrics" id="metrics"></div>
+<div class="meter" id="meter"></div><div class="legend" id="legend"></div>
+<div class="rep between"><div class="row"><button id="centerPlay">▶ 听中心</button><button id="edgePlay">▶ 听边界</button></div><button id="sequence" class="primary">▶ 组内连播</button></div>
+<div class="hint" id="repHint"></div>
+</section>
+<section id="allInfo" class="panel" hidden><div class="cards" id="cards"></div>
+<p>全量分区含 C 级储备。点击录音旁的 SID 可切换到同组试听。D 级隔离录音没有分配 SID。</p>
+<details><summary>训练与验证划分</summary><div id="summary"></div></details></section>
+<div id="results">
+<div class="tools">
+<input id="q" type="search" placeholder="组内搜索录音、手机或听审意见" aria-label="筛选录音">
+<select id="grade" aria-label="分级"><option value="">全部级别</option><option value="AB">A+B 主清单</option><option>A</option><option>B</option><option>C</option><option id="gradeD">D</option></select>
+<select id="part" aria-label="录音分区"><option value="">全部分区</option><option value="train">训练分区</option><option value="validation">验证分区</option><option value="excluded">隔离</option></select>
+<select id="hear" aria-label="听审状态"><option value="">全部听审状态</option><option value="1">有听审记录</option><option value="0">未直接听过</option><option value="full">整段听完</option></select>
+<select id="kind" aria-label="簇内位置"><option value="">全部位置</option><option>中心</option><option>边界</option></select>
+<button id="reset">清空筛选</button>
+</div>
+<div class="player"><div id="playing"><b id="hint" aria-live="polite">选择切片试听</b><small id="playInfo"></small></div>
+<div class="row" id="transport"><button id="back">上一条</button><button id="forward">下一条</button></div>
+<audio controls id="player" preload="none" aria-label="录音播放器"></audio>
+<div id="preview" hidden>
+  <div class="between">
+    <div class="row"><button id="playClip">▶ 切片</button><button id="playRaw">▶ 完整原音</button></div>
+    <small id="timing"></small>
+  </div>
+  <div id="wave" role="img" aria-label="原音波形与事件标注">
+    <i id="clipRange"></i><div id="ranges"></div>
+    <svg viewBox="0 0 288 100" preserveAspectRatio="none" aria-hidden="true"><path id="peaks"></path></svg>
+    <i id="cursor" hidden></i>
+  </div>
+  <div class="between"><small class="ev" id="eventTimes"></small><small class="cut" id="clipTimes"></small></div>
+</div>
+</div>
+<div class="between page"><span id="count" aria-live="polite"></span><div class="row"><button id="prev">上一页</button><button id="next">下一页</button></div></div>
+<div class="panel recordings" id="list"></div>
+<div class="between page" id="bottom"><button id="prev2">上一页</button><span id="position"></span><button id="next2">下一页</button></div>
+</div></main></div>
+<footer>
+<a href="sid_statistics.csv" download>全部 SID 统计表</a><a href="../04_metadata/sound_bank.csv">身份索引</a><a href="../06_splits/train/train.csv">训练主清单</a><a href="../06_splits/validation/validation.csv">验证主清单</a><a href="../04_metadata/final_labels.csv">全量录音</a><a href="../04_metadata/review_results.csv">听审记录</a><a href="sample_review.csv">抽审结果</a><a href="verification.json">核验</a>
+</footer>
+<small>SID 表示候选声音身份。A 为听审支持，B 为同簇传播，C 为储备，D 为隔离。来源组数不代表独立播放次数。</small></div>
+<script>
+const data=__RECORDINGS__, groups=__SUMMARY__, headers=__HEADERS__, stats=__STATS__;
+
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('zh-CN');
+function tag(t, text='', cls=''){
+  const el=document.createElement(t);
+  el.textContent=text;
+  if(cls) el.className=cls;
+  return el;
+}
+function pressed(el, state){el.setAttribute('aria-pressed',String(state))}
+const byID=new Map(groups.map(g=>[g[0],g]));
+const members=new Map(groups.map(g=>[g[0],[]]));
+const searchText=new Map();
+for(const r of data){
+  if(r[2]) members.get(r[2]).push(r);
+  searchText.set(r,r.slice(0,18).join(' ').toLowerCase());
+}
+const rank=r=>r[10].includes('中心')?0:r[10]?1:2;
+for(const rows of members.values()) rows.sort((a,b)=>rank(a)-rank(b));
+const mainCount=s=>stats.splits[s].A+stats.splits[s].B;
+const assigned=groups.reduce((acc,g)=>acc+g[2],0);
+const supported=groups.filter(g=>g[3]>0).length;
+$('nSid').textContent=fmt(groups.length);
+$('nAll').textContent=fmt(data.length);
+$('overview').textContent=fmt(groups.length)+' 个候选 SID（训练 '+fmt(stats.identities.train)+'，验证 '+stats.identities.validation+'），共 '+fmt(assigned)+' 条录音。含 A+B 主清单的有 '+supported+' 个 SID，另有 '+(groups.length-supported)+' 个仅含 C 级储备。';
+for(const [label,n] of [['全部录音',data.length],['候选 SID',groups.length],['训练 A+B',mainCount('train')],['验证 A+B',mainCount('validation')],['隔离 D',stats.grades.D],['直接听过',stats.reviewed]]){
+  const card=tag('div');
+  card.append(tag('b',fmt(n)),tag('small',label));
+  $('cards').append(card);
+}
+$('summary').textContent='含储备 C 的训练分区共 '+fmt(stats.identities.train)+' 个候选身份，验证 '+stats.identities.validation+' 个。按 1 至 5 次注册生成的验证任务数依次为 '+Object.values(stats.episodes).map(x=>x[0]).join('、')+'。其中 '+stats.episodes[5][1]+' 组支持相同的至少 5 条正查询。';
+function matchGroup(query){
+  const q=query.trim().toLowerCase();
+  const code=q.match(/^(?:sid[\s_-]*)?(\d{1,5})$/);
+  if(code) return g=>g[0]==='SID_'+code[1].padStart(5,'0');
+  const terms=q.split(/\s+/);
+  return g=>terms.every(t=>(g[0]+' '+g[15]).toLowerCase().includes(t));
+}
+function compare(a,b,key,dir){
+  const x=a[key], y=b[key];
+  return dir*(typeof x==='number'?x-y:x.localeCompare(y,'zh-CN')) || a[0].localeCompare(b[0]);
+}
+let mode='', selected=null, choices=[], entries=new Map();
+const sidSearch=$('sidSearch'), sidPart=$('sidPart'), sidOrder=$('sidOrder');
+const player=$('player'), pageSize=22;
+let page=0, filtered=[], current=-1, chain=false, playToken=0, rawMode=false;
+const withRaw=!!data[0][17];
+const secs=n=>Number(n.toFixed(3));
+function positionBand(el,start,end,duration){
+  el.style.left=(100*start/duration)+'%';
+  el.style.width=(100*(end-start)/duration)+'%';
+}
+function preview(r){
+  $('preview').hidden=!r;
+  if(!r) return;
+  const duration=r[18], times=r[19], start=r[12], end=start+r[15];
+  const active=current>=0;
+  pressed($('playClip'),active&&!rawMode);
+  pressed($('playRaw'),active&&rawMode);
+  $('playClip').disabled=!r[9];
+  $('playClip').textContent=r[9]?'▶ 切片 '+secs(r[15])+' s':'无切片';
+  $('playRaw').textContent='▶ 原音 '+secs(duration)+' s';
+  $('timing').textContent=times.length?'前留 '+Math.round(1000*(times[0][0]-start))+' ms · 后留 '+
+    Math.round(1000*(end-times[times.length-1][1]))+' ms':'无有效标注，仅保留原音';
+  $('ranges').replaceChildren();
+  for(const [lo,hi] of times){
+    const band=tag('i');
+    positionBand(band,lo,hi,duration);
+    $('ranges').append(band);
+  }
+  $('eventTimes').textContent=times.length?'标注 '+times.map(([a,b])=>secs(a)+'–'+secs(b)).join('、')+' s':'';
+  $('clipTimes').textContent=r[9]?'切片 '+secs(start)+'–'+secs(end)+' s':'';
+  $('clipRange').hidden=!r[9];
+  positionBand($('clipRange'),start,end,duration);
+  let path='';
+  const pixels=atob(r[20]);
+  for(let i=0;i<pixels.length;i++){
+    const h=Math.max(1,Math.round(pixels.charCodeAt(i)*47/255));
+    path+='M'+i+' '+(50-h)+'h0.8v'+(2*h)+'h-0.8Z';
+  }
+  $('peaks').setAttribute('d',path);
+  $('wave').setAttribute('aria-label',r[0]+' 原音波形，'+$('eventTimes').textContent+' '+$('clipTimes').textContent);
+  $('cursor').hidden=!active;
+  const offset=rawMode?0:start;
+  $('cursor').style.left=(100*offset/duration)+'%';
+  if(active) player.ontimeupdate=()=>{
+    $('cursor').style.left=Math.min(99.8,100*(offset+player.currentTime)/duration)+'%';
+  };
+}
+const previewIndex=()=>current<0?page*pageSize:current;
+$('playClip').onclick=()=>playAt(previewIndex(),chain,false);
+$('playRaw').onclick=()=>playAt(previewIndex(),chain,true);
+function updateControls(){
+  $('back').disabled=current<=0;
+  $('forward').disabled=current<0||current+1>=filtered.length;
+  $('sequence').textContent=chain?'■ 停止连播':'▶ 组内连播';
+  pressed($('sequence'),chain);
+  $('sequence').disabled=filtered.length<2;
+  $('sequence').title='从第 1 条开始，按顺序播放当前筛选出的 '+filtered.length+' 条录音，到本组末尾停止';
+  if(mode==='listen'&&selected){
+    for(const [name,k] of [['centerPlay',12],['edgePlay',13]]){
+      const btn=$(name), available=filtered.some(r=>r[0]===selected[k]);
+      btn.disabled=!available;
+      btn.title=selected[k]+(available?'':' 不在当前结果内，清空录音筛选后可试听');
+    }
+  }
+}
+function stopAudio(){
+  playToken++;
+  current=-1;
+  chain=false;
+  rawMode=false;
+  player.ontimeupdate=player.onended=player.onerror=null;
+  if(player.hasAttribute('src')){
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+  }
+  $('hint').textContent='选择切片试听';
+  $('playInfo').textContent='';
+  updateControls();
+}
+function playAt(index, continuous=false, original=rawMode){
+  const r=filtered[index];
+  if(!r||(!r[9]&&!r[17])) return;
+  rawMode=!!r[17] && (original||!r[9]);
+  const token=++playToken;
+  chain=continuous && mode==='listen';
+  current=index;
+  page=Math.floor(current/pageSize);
+  player.onended=()=>{
+    if(token!==playToken||!chain) return;
+    if(index+1<filtered.length && r[2]===filtered[index+1][2]) return playAt(index+1,true);
+    chain=false;
+    $('hint').textContent='本组播放完成 · '+r[0];
+    updateControls();
+  };
+  function failed(){
+    if(token!==playToken) return;
+    chain=false;
+    $('hint').textContent='无法播放 '+r[0]+'，请检查录音路径或用浏览器打开本地报告';
+    updateControls();
+  }
+  player.onerror=failed;
+  $('hint').textContent=r[0]+' · '+r[1];
+  $('playInfo').textContent=(chain?'连播 ':'')+(index+1)+' / '+filtered.length+'　'+
+    (rawMode?'完整原音':'切片 · 原音起点 '+secs(r[12])+' 秒');
+  player.src='../'+(rawMode?r[17].split('/').map(encodeURIComponent).join('/'):r[9]);
+  if(withRaw) preview(r);
+  player.play().catch(failed);
+  show();
+}
+$('centerPlay').onclick=()=>playAt(filtered.findIndex(r=>r[0]===selected[12]));
+$('edgePlay').onclick=()=>playAt(filtered.findIndex(r=>r[0]===selected[13]));
+$('sequence').onclick=()=>{if(chain){stopAudio();show()}else playAt(0,true)};
+$('back').onclick=()=>playAt(current-1,chain);
+$('forward').onclick=()=>playAt(current+1,chain);
+function show(){
+  const start=page*pageSize, pages=Math.max(1,Math.ceil(filtered.length/pageSize));
+  if(withRaw&&current<0){
+    const first=filtered[start];
+    $('hint').textContent=first?first[0]+' · '+first[1]:'无匹配录音';
+    $('playInfo').textContent=first?'试听对照 · 时间以原音为准':'';
+    preview(first);
+  }
+  $('position').textContent=(page+1)+' / '+pages+' 页';
+  $('count').textContent=fmt(filtered.length)+' 条录音　'+$('position').textContent;
+  $('prev').disabled=$('prev2').disabled=page===0;
+  $('next').disabled=$('next2').disabled=page+1>=pages;
+  $('bottom').hidden=pages<=1;
+  const list=$('list');
+  list.replaceChildren();
+  if(!filtered.length) list.append(tag('div','没有符合条件的录音，请调整筛选条件。','empty'));
+  filtered.slice(start,start+pageSize).forEach((r,i)=>{
+    const [id,name,sid,split,reason,mic,dist,source,score,file,role,notes,offset,grade,full,duration,cluster]=r;
+    const index=start+i, article=tag('article','',current===index?'focus':'');
+    const left=tag('div');
+    left.append(tag('b',id,'mono'));
+    if(role) left.append(tag('span',role==='中心边界'?'单例':role,'tiny role'));
+    left.append(tag('small',name),tag('small',[mic,dist,file?duration.toFixed(2)+' 秒':''].filter(Boolean).join(' · ')));
+    const group=tag('div');
+    if(mode==='all'&&sid){
+      const jump=tag('button',sid,'mono subtle');
+      jump.onclick=()=>jumpTo(sid);
+      group.append(jump,tag('small',byID.get(sid)[1]+' · '+source));
+    }else if(sid){
+      group.append(tag('span',source,'mono'));
+    }else{
+      group.append(tag('span','隔离 · 无 SID'),tag('small',cluster));
+    }
+    if(sid&&score!=='') group.append(tag('small','中心相似度 '+Number(score).toFixed(3)));
+    const desc=tag('div','','notes');
+    desc.append(tag('span',grade,'tag '+grade),reason);
+    if(!notes.length) desc.append(tag('small','未直接听过'));
+    for(const n of notes) desc.append(tag('small',n[0]+'–'+n[1]+' 秒　'+[n[2],n[3]].filter(Boolean).join(' · ')));
+    if(full==='1') desc.append(tag('small','整段听完'));
+    const btn=tag('button',file?(withRaw?'▶ 切片':current===index?'↻ 重播':'▶ 试听'):'未切片','listen');
+    btn.disabled=!file;
+    btn.setAttribute('aria-label',btn.textContent+' '+id);
+    btn.onclick=()=>playAt(index,false,false);
+    article.append(left,group,desc);
+    if(withRaw){
+      const pair=tag('div','','listen dual'), original=tag('button','▶ 原音','rawPlay');
+      original.setAttribute('aria-label','原音 '+id);
+      original.onclick=()=>playAt(index,false,true);
+      pressed(btn,current===index&&!rawMode);
+      pressed(original,current===index&&rawMode);
+      pair.append(btn,original);
+      article.append(pair);
+    }else article.append(btn);
+    list.append(article);
+  });
+  updateControls();
+}
+function filter(){
+  const terms=$('q').value.toLowerCase().trim().split(/\s+/);
+  const grade=$('grade').value, part=$('part').value, kind=$('kind').value, hear=$('hear').value;
+  const source=mode==='all'?data:selected?members.get(selected[0]):[];
+  filtered=source.filter(r=>(!grade||grade.includes(r[13])) && (!part||part===r[3]) &&
+    (!kind||r[10].includes(kind)) && (!hear||(hear==='full'?r[14]==='1':+hear===Number(r[11].length>0))) &&
+    terms.every(t=>searchText.get(r).includes(t)));
+  stopAudio();
+  page=0;
+  show();
+}
+function resetFilters(){
+  for(const id of ['q','grade','part','hear','kind']) $(id).value='';
+  filter();
+}
+$('q').oninput=$('grade').onchange=$('part').onchange=$('kind').onchange=$('hear').onchange=filter;
+$('prev').onclick=$('prev2').onclick=()=>{page--;show()};
+$('next').onclick=$('next2').onclick=()=>{page++;show()};
+$('reset').onclick=resetFilters;
+
+function setRoute(route){
+  // Some embedded browsers restrict history mutation on file URLs.
+  try{history.replaceState(null,'','#'+route)}catch{}
+}
+function selectGroup(g){
+  const prev=selected&&entries.get(selected[0]);
+  if(prev) pressed(prev,false);
+  selected=g||null;
+  $('noSid').hidden=!!g;
+  $('results').hidden=$('detail').hidden=!g;
+  $('narrowSid').disabled=!g;
+  if(!g){
+    setRoute('listen');
+    resetFilters();
+    return;
+  }
+  const idx=choices.indexOf(g), active=entries.get(g[0]), list=$('sidList');
+  pressed(active,true);
+  $('narrowSid').value=g[0];
+  const top=active.offsetTop;
+  if(top<list.scrollTop || top+active.offsetHeight>list.scrollTop+list.clientHeight)
+    list.scrollTop=Math.max(0,top-list.clientHeight/2);
+  $('prevSid').disabled=idx<=0;
+  $('nextSid').disabled=idx+1>=choices.length;
+  $('sidTitle').textContent=g[0];
+  $('splitLabel').textContent=g[1];
+  $('splitLabel').className=g[1]==='验证'?'tiny dev':'tiny';
+  $('singleton').hidden=g[2]!==1;
+  $('devNames').textContent=g[15].split(' | ').join('、');
+  $('metrics').replaceChildren();
+  for(const [n,label] of [[fmt(g[2]),'组内录音'],[fmt(g[3]),'A+B 主清单'],[fmt(g[7]),'来源组 · 主清单 '+g[8]],[g[9]+' / '+g[10],'直接听过 / 整段听完']]){
+    const metric=tag('div','','metric');
+    metric.append(tag('b',n),tag('span',label));
+    $('metrics').append(metric);
+  }
+  $('meter').replaceChildren();
+  $('legend').replaceChildren();
+  ['A 听审支持','B 同簇传播','C 储备'].forEach((label,i)=>{
+    const segment=tag('i');
+    segment.hidden=!g[4+i];
+    segment.style.flex=String(g[4+i]);
+    $('meter').append(segment);
+    $('legend').append(tag('span',label+' '+fmt(g[4+i])));
+  });
+  const duration=tag('small','切片合计 '+fmt(g[11])+' 秒');
+  duration.id='duration';
+  $('legend').append(duration);
+  $('centerPlay').textContent=g[2]===1?'▶ 听唯一录音':'▶ 听中心';
+  $('edgePlay').hidden=$('sequence').hidden=g[2]===1;
+  $('repHint').textContent=(g[2]===1?g[12]+' 是组内唯一录音，中心和边界指向同一条。':
+    '中心 '+g[12]+' · 边界 '+g[13]+'　连播仅播放下方筛选结果，播完本组即停。')+
+    (withRaw?' 切片前后各留最多 500 ms。':'');
+  setRoute(g[0]);
+  resetFilters();
+}
+function buildChoices(preferred=selected){
+  const match=matchGroup(sidSearch.value), key={size:2,ab:3,risk:7}[sidOrder.value];
+  choices=groups.filter(g=>match(g)&&(!sidPart.value||g[1]===sidPart.value));
+  if(key) choices.sort((a,b)=>compare(a,b,key,-1));
+  const list=$('sidList'), narrow=$('narrowSid');
+  entries.clear();
+  list.replaceChildren();
+  narrow.replaceChildren();
+  $('sidCount').textContent=fmt(choices.length)+' / '+fmt(groups.length);
+  for(const g of choices){
+    const entry=tag('button','','entry'), line=tag('span','','row');
+    entry.title=g[0]+' · '+g[15];
+    line.append(tag('span',g[0],'mono'),tag('span',g[1],g[1]==='验证'?'tiny dev':'tiny'),tag('span',fmt(g[2])+' 条','amount'));
+    entry.append(line,tag('small',g[15]));
+    entry.onclick=()=>selectGroup(g);
+    pressed(entry,false);
+    entries.set(g[0],entry);
+    list.append(entry);
+    const option=tag('option',g[0]+' · '+g[1]+' · '+g[2]+' 条 · '+g[15]);
+    option.value=g[0];
+    narrow.append(option);
+  }
+  if(!choices.length) list.append(tag('div','无匹配结果','empty'));
+  selectGroup(choices.includes(preferred)?preferred:choices[0]);
+}
+function clearChoices(preferred){
+  sidSearch.value=sidPart.value='';
+  sidOrder.value='id';
+  buildChoices(preferred||groups[0]);
+}
+sidSearch.oninput=sidPart.onchange=sidOrder.onchange=()=>buildChoices(null);
+$('sidReset').onclick=$('showAllSid').onclick=()=>clearChoices();
+$('narrowSid').onchange=()=>selectGroup(byID.get($('narrowSid').value));
+$('prevSid').onclick=()=>selectGroup(choices[choices.indexOf(selected)-1]);
+$('nextSid').onclick=()=>selectGroup(choices[choices.indexOf(selected)+1]);
+const ranges=[['单例 · 1 条',1,1],['2–4 条',2,4],['5–9 条',5,9],['10–19 条',10,19],['20 条及以上',20,Infinity]];
+const buckets=ranges.map(([label,min,max])=>{
+  const matches=g=>g[2]>=min&&g[2]<=max;
+  const rows=groups.filter(matches);
+  return {label,matches,count:rows.length,total:rows.reduce((acc,g)=>acc+g[2],0),btn:tag('button')};
+});
+const maxSize=Math.max(...buckets.map(b=>b.count));
+let bucket=null, statPage=0, orderKey=2, direction=-1, statRows=[];
+for(const b of buckets){
+  const bar=tag('div','','sizeBar'), line=tag('i');
+  line.style.width=(100*b.count/maxSize)+'%';
+  bar.append(line);
+  b.btn.append(tag('small',b.label),tag('strong',fmt(b.count)+' 个 SID'),bar,tag('small',fmt(b.total)+' 条录音'));
+  b.btn.onclick=()=>{bucket=bucket===b?null:b;filterStats()};
+  $('distribution').append(b.btn);
+}
+const columns=[[0,'SID'],[15,'设备描述'],[1,'分区'],[2,'录音数'],[3,'A+B'],[4,'A'],[5,'B'],[6,'C'],[7,'来源组'],[8,'A+B 来源组'],[9,'直接听过'],[10,'整段听完'],[11,'合计秒数'],[12,'中心'],[13,'边界']];
+const statSize=40;
+function filterStats(){
+  const match=matchGroup($('groupSearch').value);
+  const split=$('statPart').value, kind=$('statAB').value;
+  const check={main:g=>g[3]>0,reserve:g=>g[3]===0,multi:g=>g[8]>=2,six:g=>g[8]>=6};
+  statRows=groups.filter(g=>match(g)&&(!split||g[1]===split)&&(!kind||check[kind](g))&&(!bucket||bucket.matches(g)));
+  statRows.sort((a,b)=>compare(a,b,orderKey,direction));
+  for(const b of buckets) pressed(b.btn,b===bucket);
+  statPage=0;
+  showStats();
+}
+function showStats(){
+  const pages=Math.max(1,Math.ceil(statRows.length/statSize));
+  const sum=k=>statRows.reduce((n,g)=>n+g[k],0);
+  $('statCount').textContent='当前 '+fmt(statRows.length)+' 个 SID · '+fmt(sum(2))+' 条录音 · A+B '+fmt(sum(3))+' 条';
+  $('statPager').hidden=pages<=1;
+  $('statPage').textContent=(statPage+1)+' / '+pages+' 页';
+  $('statPrev').disabled=!statPage;
+  $('statNext').disabled=statPage+1>=pages;
+  $('export').disabled=!statRows.length;
+  const tr=tag('tr');
+  for(const [key,label] of columns){
+    const th=tag('th'), sorted=key===orderKey;
+    const btn=tag('button',label+(sorted?(direction>0?' ↑':' ↓'):''));
+    btn.title='按'+headers[key]+'排序';
+    if(sorted) th.setAttribute('aria-sort',direction>0?'ascending':'descending');
+    btn.onclick=()=>{
+      direction=sorted?-direction:typeof groups[0][key]==='number'?-1:1;
+      orderKey=key;
+      filterStats();
+    };
+    th.append(btn);
+    tr.append(th);
+  }
+  $('thead').replaceChildren(tr);
+  const body=$('tbody');
+  body.replaceChildren();
+  if(!statRows.length){
+    const empty=tag('tr'), td=tag('td','暂无匹配的 SID，请调整条件或重置统计。','empty');
+    td.colSpan=columns.length;
+    empty.append(td);
+    body.append(empty);
+  }
+  for(const g of statRows.slice(statSize*statPage,statSize*(statPage+1))){
+    const row=tag('tr');
+    for(const [key] of columns){
+      const td=tag('td');
+      if(key===0){
+        const btn=tag('button',g[0],'mono');
+        btn.title='进入 '+g[0]+' 试听';
+        btn.onclick=()=>jumpTo(g[0]);
+        td.append(btn);
+      }else{
+        td.textContent=typeof g[key]==='number'?fmt(g[key]):g[key];
+        if(key===15) td.title=g[key];
+      }
+      row.append(td);
+    }
+    body.append(row);
+  }
+  $('statTable').scrollTop=0;
+}
+$('groupSearch').oninput=$('statPart').onchange=$('statAB').onchange=filterStats;
+$('statPrev').onclick=()=>{statPage--;showStats()};
+$('statNext').onclick=()=>{statPage++;showStats()};
+$('clearStats').onclick=()=>{
+  $('groupSearch').value=$('statPart').value=$('statAB').value='';
+  bucket=null;
+  orderKey=2;
+  direction=-1;
+  $('statTable').scrollLeft=0;
+  filterStats();
+};
+function csvFor(rows){
+  const cell=x=>'"'+String(x).replaceAll('"','""')+'"';
+  return '\ufeff'+[headers,...rows].map(g=>g.map(cell).join(',')).join('\r\n')+'\r\n';
+}
+$('export').onclick=()=>{
+  const a=tag('a');
+  a.href=URL.createObjectURL(new Blob([csvFor(statRows)],{type:'text/csv;charset=utf-8'}));
+  a.download='sid_statistics_'+statRows.length+'.csv';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+};
+function view(next,target){
+  stopAudio();
+  mode=next;
+  const listen=mode==='listen', all=mode==='all';
+  pressed($('toListen'),listen);
+  pressed($('toStats'),mode==='stats');
+  pressed($('toAll'),all);
+  $('browser').hidden=mode==='stats';
+  $('statView').hidden=mode!=='stats';
+  $('browser').className=listen?'main':'';
+  $('sidebar').hidden=$('transport').hidden=$('detail').hidden=!listen;
+  $('part').hidden=$('allInfo').hidden=!all;
+  $('noSid').hidden=true;
+  $('results').hidden=false;
+  $('gradeD').hidden=$('gradeD').disabled=!all;
+  $('q').placeholder=(all?'搜索设备、SID':'组内搜索录音')+'、手机或听审意见';
+  if(listen){
+    if(target) clearChoices(target);
+    else if(!entries.size&&!sidSearch.value&&!sidPart.value) buildChoices();
+    else selectGroup(selected);
+  }else{
+    setRoute(mode);
+    if(all) resetFilters();
+    else if(!$('statCount').textContent) filterStats();
+  }
+}
+function jumpTo(sid){
+  view('listen',byID.get(sid));
+  window.scrollTo(0,0);
+}
+function route(){
+  const path=location.hash.slice(1);
+  if(path==='stats'||path==='all') view(path);
+  else if(/^sid[_-]?\d+$/i.test(path)&&!byID.has(path.toUpperCase())){
+    view('listen');
+    sidSearch.value=path;
+    buildChoices(null);
+  }else view('listen',byID.get(path.toUpperCase())||groups[0]);
+}
+$('toListen').onclick=()=>view('listen');
+$('toStats').onclick=()=>view('stats');
+$('toAll').onclick=()=>view('all');
+window.addEventListener('hashchange',route);
+route();
+</script>
+</body>
+</html>
