@@ -2,7 +2,41 @@
 
 [AI 交接与验收](AGENTS.md) · [重建脚本](rebuild.py) · [冻结清单](snapshot.zip)
 
-从黄区本地文件恢复录音、切片、标签、声音身份、训练采样表、验证任务和试听页。独立测试集仍在建设。仓库不含录音、原配 TXT、模型、特征缓存或训练结果。
+从黄区本地文件恢复录音、切片、标签、声音身份、训练采样表、验证任务和试听页。[10 个提示音的测试集](#household10) 可以单独构建，支持联网按需下载。仓库不含录音、原配 TXT、模型、特征缓存或训练结果。
+
+<a id="household10"></a>
+## 黄区快速开始 · 10 个提示音的测试集
+
+在仓库根目录运行，Python 3.12。将 --out 换成 v1.2 根目录，脚本自动追加 `06_splits/test`。已有训练集可直接补测，不用重建训练集。只做评测也能传入新目录。若之后要从零建完整训练集，请先用下方的 rebuild.py 建在空路径，再补测试集。
+
+~~~sh
+python -m pip install -r requirements.txt
+python rebuild_test.py build --download --out ./v1.2
+python rebuild_test.py verify --out ./v1.2
+~~~
+
+验收看 `PASS household10-v1`。打开 `06_splits/test/试听.html` 按 ID 试听。主清单为 `test.csv`，其中 clip_path 相对 --out。主评测用 `5shot.jsonl`，另有 `1shot.jsonl` 和 `3shot.jsonl`。项目冻结清单 [household10.zip](household10.zip) 只存元数据、说明、试听页面和公开源文件索引。请让脚本自动读取，勿将其当成音频包解压。
+
+**下载与离线复建**
+
+- --download 从 [Visualfy](https://zenodo.org/records/3689288) 和 [RealDESED](https://zenodo.org/records/20056072) 用 HTTP Range 读取所需 ZIP 成员，首次约 29 MB。缓存默认在输出目录旁的 `v1.2.household10-cache`，也可指定 --cache。可在有网络的黄区电脑下载，然后将缓存传到服务器，用 --roots 指定缓存。下载中断可重复同一命令，已校验的源文件可复用。
+- 已有源文件时使用以下命令。传一个或多个解压目录即可，支持文件改名。Visualfy 需要原包的 pattern_sounds，RealDESED 需要 train.zip 和 test.zip 中选定的 10 条母录音。若代理不支持 Range，可自行下载官方压缩包并解压。也支持按最终 WAV 哈希复用旧副本。
+
+~~~sh
+python rebuild_test.py scan --roots ./Visualfy ./RealDESED --out ./v1.2
+python rebuild_test.py build --roots ./Visualfy ./RealDESED --out ./v1.2
+python rebuild_test.py verify --out ./v1.2
+~~~
+
+缺文件时退出码 2，具体源路径和 SHA-256 见输出目录旁的 *.test.missing.csv。可把 --roots 和 --download 连用，仅下载缺项。脚本先在内存核对全部输出，再写入缺少的文件。遇到异版文件拒绝覆盖。verify 不联网，检查字节、音频规格、注册查询隔离和任务数量。原 rebuild.py verify 只验收下方基线，test=0 对应实机盲测预留表 reserved.csv。
+
+**冻结口径**
+
+100 条 Visualfy 原 WAV 按 10 个音型分组，各 5 条注册、5 条正查询。另有 10 条厨房干扰，按整段 RealDESED 母录音重采样到 16 kHz，再用冻结采样边界裁到 4 秒。所有入选片段均已逐条 AI 听审，复建直接沿用结果。每个 K 的 10 个任务各有 5 条正查询、5 条指定相似音和 50 条其他负例。模型只接收音频，阈值在验证集上确定。
+
+本版测家庭提示音匹配和拒识，目标音型未确认实机型号或独立触发次数。厨房场景仅为负例。它与 visualfy_pilot_v0.1 的 test 共用录音，不能当成两份独立盲测。权限、署名、每个音型的对照与计分说明见输出目录的 `06_splits/test/README.md`。
+
+## 训练和验证基线
 
 | 模式 | 输入 | 录音 | 切片 | 训练 A+B | 验证 A+B | 独立测试 | SID |
 |---|---|---:|---:|---:|---:|---:|---:|
