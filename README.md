@@ -4,6 +4,14 @@
 
 从黄区本地文件恢复录音、切片、标签、声音身份、训练采样表、验证任务和试听页。[新版测试集](#household10-v2) 与[原版测试集](#household10) 均可单独构建。仓库不含录音、原配 TXT、模型、特征缓存或训练结果。
 
+## 模型选型与实验方案
+
+已有 v1.2 和 household10-v2 的环境拉取更新后直接看 [黄区实验方案](12_model_selection/EXPERIMENT_PLAN.md)，不需要重建数据。先冻结 ATST-Frame Strong、EfficientSED、BEATs Strong、Dasheng-Base，按 5-shot 比较均值余弦和保序匹配。根据独立开发集表现筛选精度和端侧候选，再决定微调范围。
+
+[10 款模型选型依据](12_model_selection/README.md) · [权重索引](12_model_selection/checkpoints.json) · [模型清单](12_model_selection/模型清单.csv) · [离线交互表](12_model_selection/模型选型.html)
+
+交互表在本地浏览器打开。仓库提供实验设计、权重版本和来源，未附模型权重或推理、训练代码。公开论文成绩与本项目实测结果分开记录。
+
 <a id="household10-v2"></a>
 ## 更新到 household10-v2
 
