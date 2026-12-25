@@ -22,7 +22,9 @@ python -c "from rebuild import snapshot,records; print(records(snapshot('full'),
 
 ## 测试集重建
 
-如果任务仅为测试集，直接运行 README 的 rebuild_test.py，不要求三包或训练集。若两者都建，先运行 rebuild.py，再把同一个 --out 根目录传给 rebuild_test.py。build --download 仅取 Zenodo 的公开录音。无网时用 --roots 指定解压目录或下载缓存。执行独立的 verify，预期 PASS household10-v1、110 条 WAV、10 个目标、30 个任务。原基线的 reserved.csv 保留为空，禁止把训练、验证样本填入测试集。
+默认按 README 的 household10-v2 段运行 rebuild_test_v2.py。只升级测试集时沿用已有 v1.2 根目录，脚本自动复用 06_splits/test 的 110 条原录音并补建 06_splits/test_v2。无需重跑训练集、旧测试集、特征提取或听审。若用户从零构建训练集和测试集，先运行 rebuild.py，再为新测试集传入同一个 --out。build --download 仅取 Zenodo 的公开录音。无网时用 --roots 指定解压目录或下载缓存。缺项、下载或哈希异常需报告，禁止跳过验收。
+
+执行独立的 verify，预期 PASS household10-v2、232 条 WAV、10 个目标、30 个任务。每个 K 按 pairs.csv 做 733 次真实判断，不能假定每个目标的查询数相同。diagnostic.csv 的 45 组变换和原序对照独立评测，不计入真实负例。训练和验证不使用这些 WAV。只在用户需要原版时运行 rebuild_test.py，验收看 PASS household10-v1、110 条 WAV。原基线 reserved.csv 保留为空。
 
 household10.zip 仅冻结公开源索引、清单、听审记录、说明、试听页和校验摘要。仓库不收录 WAV、下载缓存、缺失清单和重建产物。复建不重新划分或听审。目标来自 Visualfy 的旧评测子集，RealDESED 只作负例。实机盲测仍需独立采集。报告结果时分别说明基线与该测试集的验收情况。
 

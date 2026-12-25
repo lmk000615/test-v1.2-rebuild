@@ -2,10 +2,29 @@
 
 [AI 交接与验收](AGENTS.md) · [重建脚本](rebuild.py) · [冻结清单](snapshot.zip)
 
-从黄区本地文件恢复录音、切片、标签、声音身份、训练采样表、验证任务和试听页。[10 个提示音的测试集](#household10) 可以单独构建，支持联网按需下载。仓库不含录音、原配 TXT、模型、特征缓存或训练结果。
+从黄区本地文件恢复录音、切片、标签、声音身份、训练采样表、验证任务和试听页。[新版测试集](#household10-v2) 与[原版测试集](#household10) 均可单独构建。仓库不含录音、原配 TXT、模型、特征缓存或训练结果。
+
+<a id="household10-v2"></a>
+## 更新到 household10-v2
+
+已建好 v1 的黄区环境可直接增量更新。在本仓库根目录运行下面的命令，把两处 `./v1.2` 换成原数据集根目录，即包含 `06_splits` 的目录。首次使用建议 Python 3.12 并运行 `python -m pip install -r requirements.txt`。训练集、验证集和原版测试集保持不变。
+
+~~~sh
+git pull --ff-only origin main
+python rebuild_test_v2.py build --download --out ./v1.2
+python rebuild_test_v2.py verify --out ./v1.2
+~~~
+
+验收看 `PASS household10-v2`，共 232 条 WAV、10 个目标、30 个任务。使用新目录 **`06_splits/test_v2/`** 下的 `试听.html`、`5shot.jsonl`、`test.csv`、`pairs.csv`、`diagnostic.csv` 和 `score_pairs.py`。评测程序需切换到这个目录。录音路径依然相对 --out。使用新脚本时无需先运行旧脚本。
+
+- [重建脚本](rebuild_test_v2.py) 会自动查找同一根目录的 `06_splits/test`、`06_splits/test_v2` 和旧版同名缓存。已有 v1 可复用 110 条 WAV，新增 32 份公开源文件约 48 MB。从空目录构建约 76 MB。通过 HTTP Range 按需取 [Visualfy](https://zenodo.org/records/3689288)、[RealDESED](https://zenodo.org/records/20056072) 和 [FSD50K](https://zenodo.org/records/4060432) 的 ZIP 成员。默认缓存为输出目录旁的 `v1.2.household10-cache`。下载中断可以重试，已核对的文件会保留。
+- 离线服务器可用 `python rebuild_test_v2.py build --roots ./old-v1/06_splits/test ./v1.2.household10-cache --out ./v1.2`，将两个输入路径换成实际存在的目录。若只传缓存，需确保原测试集在 --out 下或缓存含全部 142 个原始文件。把 build 改为 scan 可先检查输入缺项。缺项时返回 2，在输出目录旁写入 `*.test_v2.missing.csv`，补齐后再运行 build、verify。异版输出拒绝覆盖。
+- [冻结包](household10-v2.zip) 保存元数据、公开源索引、听审记录、页面、评分脚本和诊断变换参数，由脚本自动读取。90 条诊断 WAV 由 20 条正查询按冻结的采样点、块顺序、填补区间、淡化长度在本机生成。校验会逐项检查全部音频与标签对应关系。
+
+**评测变化**　每个 K 的真实判断由 600 对增至 733 对，保留旧 600 对，新增 40 对指定近似音及 93 对去重后的微波炉场景。每个目标的查询总数随重合情况变化，请按任务清单读取，避免写死 60。微波炉视图共 100 对，含 7 对已在近似音出现的组合。新增相似音含非家电提示，已在 test.csv 标注。另有 45 组变换与原序对照，仅用于诊断，不能混入真实拒识率。评分方法、逐条来源与授权说明见生成的 `06_splits/test_v2/README.md`。
 
 <a id="household10"></a>
-## 黄区快速开始 · 10 个提示音的测试集
+## 原版 household10-v1 · 10 个提示音的测试集
 
 在仓库根目录运行，Python 3.12。将 --out 换成 v1.2 根目录，脚本自动追加 `06_splits/test`。已有训练集可直接补测，不用重建训练集。只做评测也能传入新目录。若之后要从零建完整训练集，请先用下方的 rebuild.py 建在空路径，再补测试集。
 
