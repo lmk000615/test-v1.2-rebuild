@@ -21,3 +21,10 @@
 !/12_model_selection/checkpoints.json
 !/12_model_selection/模型选型.html
 !/12_model_selection/模型清单.csv
+!/v21/
+!/v21/README.md
+!/v21/recover.py
+!/v21/partition.py
+!/v21/engineering/
+!/v21/engineering/*.py
+!/v21/engineering/RELEASE.md

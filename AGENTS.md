@@ -1,5 +1,9 @@
 # 黄区 AI 交接
 
+## V2.1 优先入口
+
+用户要复现 V2.1 时，先按 [v21/README.md](v21/README.md) 检查本机已有的 v1.2、私有配套包或 V2.0 工程。优先完整复建，缺配套包和工程时先恢复训练音频。必须报告 FULL 或 AUDIO ONLY，不能把旧测试集当作新版。只使用本地原音，不上传，不训练。下方旧版步骤仅用于补齐 v1.2。
+
 ## 模型选型与实验交接
 
 用户要做模型选型或实验时，先看 [黄区实验方案](12_model_selection/EXPERIMENT_PLAN.md) 和 [选型报告](12_model_selection/README.md)。按 checkpoints.json 中的 priority、wave、revision 和 checkpoint 确定权重。若 v1.2 和 test_v2 已就绪，直接核验和复用，跳过下方重建步骤。更新文档本身不触发下载权重、推理或训练。
