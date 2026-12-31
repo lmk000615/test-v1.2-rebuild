@@ -1,0 +1,2040 @@
+﻿model_id,name,tensor,dimensions,elements,first_round,tail_layer
+1,ATST-Frame Strong,model.atst.mask_embed,1×1×768,768,frozen,0
+1,ATST-Frame Strong,model.atst.pos_embed,1×251×768,192768,frozen,0
+1,ATST-Frame Strong,model.atst.patch_embed.patch_embed.weight,768×256,196608,frozen,0
+1,ATST-Frame Strong,model.atst.patch_embed.patch_embed.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.0.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.1.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.2.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.3.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.4.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.5.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.6.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.7.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.8.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.9.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.attn.proj.weight,768×768,589824,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.10.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.norm1.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.norm1.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.attn.qkv.weight,2304×768,1769472,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.attn.proj.weight,768×768,589824,frozen,1
+1,ATST-Frame Strong,model.atst.blocks.11.attn.proj.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.norm2.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.norm2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.mlp.fc1.weight,3072×768,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.mlp.fc1.bias,3072,3072,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.mlp.fc2.weight,768×3072,2359296,frozen,0
+1,ATST-Frame Strong,model.atst.blocks.11.mlp.fc2.bias,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.norm_frame.weight,768,768,frozen,0
+1,ATST-Frame Strong,model.atst.norm_frame.bias,768,768,frozen,0
+1,ATST-Frame Strong,strong_head.weight,447×768,343296,frozen,0
+1,ATST-Frame Strong,strong_head.bias,447,447,frozen,0
+1,ATST-Frame Strong,weak_head.weight,447×768,343296,frozen,0
+1,ATST-Frame Strong,weak_head.bias,447,447,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.0.0.weight,16×1×3×3,144,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.0.1.weight,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.0.1.bias,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.1.block.0.0.weight,16×1×3×3,144,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.1.block.0.1.weight,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.1.block.0.1.bias,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.1.block.1.0.weight,16×16×1×1,256,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.1.block.1.1.weight,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.1.block.1.1.bias,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.0.0.weight,64×16×1×1,1024,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.0.1.weight,64,64,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.0.1.bias,64,64,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.1.0.weight,64×1×3×3,576,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.1.1.weight,64,64,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.1.1.bias,64,64,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.2.0.weight,24×64×1×1,1536,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.2.1.weight,24,24,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.2.block.2.1.bias,24,24,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.0.0.weight,72×24×1×1,1728,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.0.1.weight,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.0.1.bias,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.1.0.weight,72×1×3×3,648,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.1.1.weight,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.1.1.bias,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.2.0.weight,24×72×1×1,1728,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.2.1.weight,24,24,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.3.block.2.1.bias,24,24,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.0.0.weight,72×24×1×1,1728,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.0.1.weight,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.0.1.bias,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.1.0.weight,72×1×5×5,1800,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.1.1.weight,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.1.1.bias,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.2.conc_se_layers.0.fc1.weight,24×72,1728,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.2.conc_se_layers.0.fc1.bias,24,24,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.2.conc_se_layers.0.fc2.weight,72×24,1728,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.2.conc_se_layers.0.fc2.bias,72,72,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.3.0.weight,40×72×1×1,2880,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.3.1.weight,40,40,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.4.block.3.1.bias,40,40,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.0.0.weight,120×40×1×1,4800,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.0.1.weight,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.0.1.bias,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.1.0.weight,120×1×5×5,3000,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.1.1.weight,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.1.1.bias,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.2.conc_se_layers.0.fc1.weight,32×120,3840,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.2.conc_se_layers.0.fc1.bias,32,32,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.2.conc_se_layers.0.fc2.weight,120×32,3840,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.2.conc_se_layers.0.fc2.bias,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.3.0.weight,40×120×1×1,4800,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.3.1.weight,40,40,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.5.block.3.1.bias,40,40,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.0.0.weight,120×40×1×1,4800,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.0.1.weight,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.0.1.bias,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.1.0.weight,120×1×5×5,3000,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.1.1.weight,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.1.1.bias,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.2.conc_se_layers.0.fc1.weight,32×120,3840,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.2.conc_se_layers.0.fc1.bias,32,32,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.2.conc_se_layers.0.fc2.weight,120×32,3840,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.2.conc_se_layers.0.fc2.bias,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.3.0.weight,40×120×1×1,4800,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.3.1.weight,40,40,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.6.block.3.1.bias,40,40,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.0.0.weight,240×40×1×1,9600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.0.1.weight,240,240,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.0.1.bias,240,240,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.1.0.weight,240×1×3×3,2160,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.1.1.weight,240,240,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.1.1.bias,240,240,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.2.0.weight,80×240×1×1,19200,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.2.1.weight,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.7.block.2.1.bias,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.0.0.weight,200×80×1×1,16000,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.0.1.weight,200,200,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.0.1.bias,200,200,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.1.0.weight,200×1×3×3,1800,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.1.1.weight,200,200,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.1.1.bias,200,200,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.2.0.weight,80×200×1×1,16000,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.2.1.weight,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.8.block.2.1.bias,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.0.0.weight,184×80×1×1,14720,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.0.1.weight,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.0.1.bias,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.1.0.weight,184×1×3×3,1656,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.1.1.weight,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.1.1.bias,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.2.0.weight,80×184×1×1,14720,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.2.1.weight,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.9.block.2.1.bias,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.0.0.weight,184×80×1×1,14720,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.0.1.weight,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.0.1.bias,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.1.0.weight,184×1×3×3,1656,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.1.1.weight,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.1.1.bias,184,184,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.2.0.weight,80×184×1×1,14720,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.2.1.weight,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.10.block.2.1.bias,80,80,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.0.0.weight,480×80×1×1,38400,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.0.1.weight,480,480,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.0.1.bias,480,480,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.1.0.weight,480×1×3×3,4320,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.1.1.weight,480,480,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.1.1.bias,480,480,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.2.conc_se_layers.0.fc1.weight,120×480,57600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.2.conc_se_layers.0.fc1.bias,120,120,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.2.conc_se_layers.0.fc2.weight,480×120,57600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.2.conc_se_layers.0.fc2.bias,480,480,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.3.0.weight,112×480×1×1,53760,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.3.1.weight,112,112,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.11.block.3.1.bias,112,112,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.0.0.weight,672×112×1×1,75264,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.0.1.weight,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.0.1.bias,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.1.0.weight,672×1×3×3,6048,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.1.1.weight,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.1.1.bias,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.2.conc_se_layers.0.fc1.weight,168×672,112896,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.2.conc_se_layers.0.fc1.bias,168,168,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.2.conc_se_layers.0.fc2.weight,672×168,112896,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.2.conc_se_layers.0.fc2.bias,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.3.0.weight,112×672×1×1,75264,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.3.1.weight,112,112,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.12.block.3.1.bias,112,112,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.0.0.weight,672×112×1×1,75264,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.0.1.weight,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.0.1.bias,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.1.0.weight,672×1×5×5,16800,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.1.1.weight,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.1.1.bias,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.2.conc_se_layers.0.fc1.weight,168×672,112896,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.2.conc_se_layers.0.fc1.bias,168,168,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.2.conc_se_layers.0.fc2.weight,672×168,112896,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.2.conc_se_layers.0.fc2.bias,672,672,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.3.0.weight,160×672×1×1,107520,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.3.1.weight,160,160,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.13.block.3.1.bias,160,160,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.0.0.weight,960×160×1×1,153600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.0.1.weight,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.0.1.bias,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.1.0.weight,960×1×5×5,24000,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.1.1.weight,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.1.1.bias,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.2.conc_se_layers.0.fc1.weight,240×960,230400,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.2.conc_se_layers.0.fc1.bias,240,240,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.2.conc_se_layers.0.fc2.weight,960×240,230400,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.2.conc_se_layers.0.fc2.bias,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.3.0.weight,160×960×1×1,153600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.3.1.weight,160,160,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.14.block.3.1.bias,160,160,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.0.0.weight,960×160×1×1,153600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.0.1.weight,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.0.1.bias,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.1.0.weight,960×1×5×5,24000,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.1.1.weight,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.1.1.bias,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.2.conc_se_layers.0.fc1.weight,240×960,230400,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.2.conc_se_layers.0.fc1.bias,240,240,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.2.conc_se_layers.0.fc2.weight,960×240,230400,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.2.conc_se_layers.0.fc2.bias,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.3.0.weight,160×960×1×1,153600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.3.1.weight,160,160,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.15.block.3.1.bias,160,160,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.16.0.weight,960×160×1×1,153600,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.16.1.weight,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,model.fmn.features.16.1.bias,960,960,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.0.weight,256×960,245760,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.0.bias,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.0.pos_encoding.freqs,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.0.norm.gamma,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.0.to_qkv.weight,768×256,196608,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.0.to_gates.weight,8×256,2048,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.0.to_gates.bias,8,8,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.0.to_out.0.weight,256×256,65536,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.1.net.0.gamma,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.1.net.1.weight,1024×256,262144,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.1.net.1.bias,1024,1024,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.1.net.4.weight,256×1024,262144,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.0.1.net.4.bias,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.0.pos_encoding.freqs,16,16,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.0.norm.gamma,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.0.to_qkv.weight,768×256,196608,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.0.to_gates.weight,8×256,2048,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.0.to_gates.bias,8,8,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.0.to_out.0.weight,256×256,65536,frozen,1
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.1.net.0.gamma,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.1.net.1.weight,1024×256,262144,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.1.net.1.bias,1024,1024,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.1.net.4.weight,256×1024,262144,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.layers.1.1.net.4.bias,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,seq_model.1.norm.gamma,256,256,frozen,0
+2,EfficientSED fmn10 + TF256,strong_head.weight,447×256,114432,frozen,0
+2,EfficientSED fmn10 + TF256,strong_head.bias,447,447,frozen,0
+2,EfficientSED fmn10 + TF256,weak_head.weight,447×256,114432,frozen,0
+2,EfficientSED fmn10 + TF256,weak_head.bias,447,447,frozen,0
+3,BEATs Strong,model.beats.post_extract_proj.weight,768×512,393216,frozen,0
+3,BEATs Strong,model.beats.post_extract_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.patch_embedding.weight,512×1×16×16,131072,frozen,0
+3,BEATs Strong,model.beats.encoder.pos_conv.0.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.pos_conv.0.parametrizations.weight.original0,1×1×128,128,frozen,0
+3,BEATs Strong,model.beats.encoder.pos_conv.0.parametrizations.weight.original1,768×48×128,4718592,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.relative_attention_bias.weight,320×12,3840,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.0.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.1.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.2.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.3.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.4.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.5.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.6.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.7.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.8.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.9.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.v_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.10.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.grep_a,1×12×1×1,12,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.k_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.k_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.v_proj.weight,768×768,589824,frozen,1
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.v_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.q_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.q_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.out_proj.weight,768×768,589824,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.out_proj.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.grep_linear.weight,8×64,512,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn.grep_linear.bias,8,8,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.self_attn_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.fc1.weight,3072×768,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.fc1.bias,3072,3072,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.fc2.weight,768×3072,2359296,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.fc2.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.final_layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layers.11.final_layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layer_norm.weight,768,768,frozen,0
+3,BEATs Strong,model.beats.encoder.layer_norm.bias,768,768,frozen,0
+3,BEATs Strong,model.beats.layer_norm.weight,512,512,frozen,0
+3,BEATs Strong,model.beats.layer_norm.bias,512,512,frozen,0
+3,BEATs Strong,strong_head.weight,447×768,343296,frozen,0
+3,BEATs Strong,strong_head.bias,447,447,frozen,0
+3,BEATs Strong,weak_head.weight,447×768,343296,frozen,0
+3,BEATs Strong,weak_head.bias,447,447,frozen,0
+4,Dasheng-Base,encoder.time_pos_embed,1×768×1×252,193536,frozen,0
+4,Dasheng-Base,encoder.freq_pos_embed,1×768×1×1,768,frozen,0
+4,Dasheng-Base,encoder.init_bn.1.weight,64,64,frozen,0
+4,Dasheng-Base,encoder.init_bn.1.bias,64,64,frozen,0
+4,Dasheng-Base,encoder.patch_embed.proj.weight,768×1×64×4,196608,frozen,0
+4,Dasheng-Base,encoder.patch_embed.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.0.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.0.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.0.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.0.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.0.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.0.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.0.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.0.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.0.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.0.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.0.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.0.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.1.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.1.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.1.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.1.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.1.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.1.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.1.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.1.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.1.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.1.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.1.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.1.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.2.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.2.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.2.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.2.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.2.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.2.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.2.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.2.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.2.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.2.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.2.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.2.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.3.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.3.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.3.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.3.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.3.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.3.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.3.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.3.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.3.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.3.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.3.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.3.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.4.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.4.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.4.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.4.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.4.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.4.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.4.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.4.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.4.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.4.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.4.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.4.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.5.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.5.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.5.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.5.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.5.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.5.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.5.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.5.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.5.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.5.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.5.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.5.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.6.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.6.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.6.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.6.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.6.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.6.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.6.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.6.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.6.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.6.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.6.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.6.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.7.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.7.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.7.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.7.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.7.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.7.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.7.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.7.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.7.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.7.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.7.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.7.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.8.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.8.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.8.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.8.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.8.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.8.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.8.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.8.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.8.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.8.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.8.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.8.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.9.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.9.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.9.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.9.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.9.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.9.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.9.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.9.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.9.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.9.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.9.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.9.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.10.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.10.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.10.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.10.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.10.attn.proj.weight,768×768,589824,frozen,0
+4,Dasheng-Base,encoder.blocks.10.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.10.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.10.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.10.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.10.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.10.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.10.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.11.norm1.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.11.norm1.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.11.attn.qkv.weight,2304×768,1769472,frozen,0
+4,Dasheng-Base,encoder.blocks.11.attn.qkv.bias,2304,2304,frozen,0
+4,Dasheng-Base,encoder.blocks.11.attn.proj.weight,768×768,589824,frozen,1
+4,Dasheng-Base,encoder.blocks.11.attn.proj.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.11.norm2.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.11.norm2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.blocks.11.mlp.fc1.weight,3072×768,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.11.mlp.fc1.bias,3072,3072,frozen,0
+4,Dasheng-Base,encoder.blocks.11.mlp.fc2.weight,768×3072,2359296,frozen,0
+4,Dasheng-Base,encoder.blocks.11.mlp.fc2.bias,768,768,frozen,0
+4,Dasheng-Base,encoder.norm.weight,768,768,frozen,0
+4,Dasheng-Base,encoder.norm.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.cls_token,1×1×768,768,frozen,0
+5,fPaSST Strong,model.fpasst.dist_token,1×1×768,768,frozen,0
+5,fPaSST Strong,model.fpasst.new_pos_embed,1×2×768,1536,frozen,0
+5,fPaSST Strong,model.fpasst.freq_new_pos_embed,1×768×1×1,768,frozen,0
+5,fPaSST Strong,model.fpasst.time_new_pos_embed,1×768×1×250,192000,frozen,0
+5,fPaSST Strong,model.fpasst.conv_in_1.weight,16×1×3×3,144,frozen,0
+5,fPaSST Strong,model.fpasst.conv_in_1.bias,16,16,frozen,0
+5,fPaSST Strong,model.fpasst.conv_in_2.weight,32×16×3×3,4608,frozen,0
+5,fPaSST Strong,model.fpasst.conv_in_2.bias,32,32,frozen,0
+5,fPaSST Strong,model.fpasst.conv_in_3.weight,64×32×3×3,18432,frozen,0
+5,fPaSST Strong,model.fpasst.conv_in_3.bias,64,64,frozen,0
+5,fPaSST Strong,model.fpasst.patch_embed.proj.weight,768×16×128×2,3145728,frozen,0
+5,fPaSST Strong,model.fpasst.patch_embed.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.0.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.1.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.2.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.3.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.4.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.5.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.6.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.7.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.8.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.9.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.attn.proj.weight,768×768,589824,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.10.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.norm1.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.norm1.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.attn.qkv.weight,2304×768,1769472,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.attn.qkv.bias,2304,2304,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.attn.proj.weight,768×768,589824,frozen,1
+5,fPaSST Strong,model.fpasst.blocks.11.attn.proj.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.norm2.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.norm2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.mlp.fc1.weight,3072×768,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.mlp.fc1.bias,3072,3072,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.mlp.fc2.weight,768×3072,2359296,frozen,0
+5,fPaSST Strong,model.fpasst.blocks.11.mlp.fc2.bias,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.norm.weight,768,768,frozen,0
+5,fPaSST Strong,model.fpasst.norm.bias,768,768,frozen,0
+5,fPaSST Strong,strong_head.weight,447×768,343296,frozen,0
+5,fPaSST Strong,strong_head.bias,447,447,frozen,0
+5,fPaSST Strong,weak_head.weight,447×768,343296,frozen,0
+5,fPaSST Strong,weak_head.bias,447,447,frozen,0
+6,M2D Strong,model.m2d.backbone.cls_token,1×1×768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.pos_embed,1×311×768,238848,frozen,0
+6,M2D Strong,model.m2d.backbone.norm_stats,2,2,frozen,0
+6,M2D Strong,model.m2d.backbone.patch_embed.proj.weight,768×1×16×16,196608,frozen,0
+6,M2D Strong,model.m2d.backbone.patch_embed.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.0.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.1.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.2.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.3.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.4.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.5.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.6.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.7.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.8.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.9.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.attn.proj.weight,768×768,589824,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.10.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.norm1.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.norm1.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.attn.qkv.weight,2304×768,1769472,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.attn.qkv.bias,2304,2304,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.attn.proj.weight,768×768,589824,frozen,1
+6,M2D Strong,model.m2d.backbone.blocks.11.attn.proj.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.norm2.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.norm2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.mlp.fc1.weight,3072×768,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.mlp.fc1.bias,3072,3072,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.mlp.fc2.weight,768×3072,2359296,frozen,0
+6,M2D Strong,model.m2d.backbone.blocks.11.mlp.fc2.bias,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.norm.weight,768,768,frozen,0
+6,M2D Strong,model.m2d.backbone.norm.bias,768,768,frozen,0
+6,M2D Strong,strong_head.weight,447×3840,1716480,frozen,0
+6,M2D Strong,strong_head.bias,447,447,frozen,0
+6,M2D Strong,weak_head.weight,447×3840,1716480,frozen,0
+6,M2D Strong,weak_head.bias,447,447,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.0.weight,192×1×4×4,3072,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.1.weight,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.1.bias,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.3.weight,192×192×2×1,73728,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.4.weight,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.4.bias,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.6.weight,192×192×2×1,73728,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.7.weight,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.7.bias,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.9.weight,192×192×2×1,73728,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.10.weight,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.10.bias,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.12.weight,192×192×2×1,73728,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.13.weight,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.13.bias,192,192,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.15.weight,768×192×2×1,294912,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.16.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.patch_embed.patch_embed.proj.16.bias,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.0.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.1.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.2.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.3.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.4.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.5.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.6.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.7.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.8.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.9.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.attn.proj.weight,768×768,589824,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.10.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.norm1.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.attn.qkv.weight,2304×768,1769472,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.attn.q_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.attn.q_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.attn.k_norm.weight,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.attn.k_norm.bias,64,64,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.attn.proj.weight,768×768,589824,frozen,1
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.norm2.weight,768,768,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.mlp.gate.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.mlp.value.weight,2048×768,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.blocks.11.mlp.proj.weight,768×2048,1572864,frozen,0
+7,BEST-RQ-2.2 Base · 2M,adapter.encoder.norm.weight,768,768,frozen,0
+8,PE-A-Frame Small,text_audio_logit_scale,1,1,frozen,0
+8,PE-A-Frame Small,text_audio_logit_bias,1,1,frozen,0
+8,PE-A-Frame Small,text_model.embeddings.tok_embeddings.weight,50368×1024,51576832,frozen,0
+8,PE-A-Frame Small,text_model.embeddings.norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.0.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.0.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.0.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.0.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.0.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.1.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.1.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.1.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.1.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.1.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.1.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.2.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.2.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.2.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.2.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.2.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.2.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.3.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.3.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.3.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.3.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.3.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.3.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.4.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.4.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.4.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.4.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.4.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.4.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.5.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.5.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.5.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.5.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.5.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.5.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.6.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.6.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.6.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.6.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.6.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.6.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.7.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.7.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.7.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.7.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.7.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.7.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.8.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.8.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.8.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.8.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.8.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.8.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.9.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.9.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.9.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.9.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.9.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.9.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.10.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.10.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.10.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.10.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.10.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.10.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.11.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.11.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.11.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.11.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.11.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.11.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.12.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.12.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.12.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.12.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.12.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.12.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.13.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.13.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.13.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.13.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.13.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.13.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.14.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.14.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.14.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.14.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.14.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.14.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.15.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.15.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.15.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.15.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.15.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.15.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.16.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.16.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.16.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.16.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.16.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.16.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.17.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.17.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.17.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.17.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.17.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.17.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.18.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.18.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.18.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.18.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.18.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.18.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.19.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.19.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.19.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.19.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.19.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.19.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.20.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.20.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.20.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.20.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.20.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.20.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.layers.21.attn_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.21.attn.Wqkv.weight,3072×1024,3145728,frozen,0
+8,PE-A-Frame Small,text_model.layers.21.attn.Wo.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,text_model.layers.21.mlp_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_model.layers.21.mlp.Wi.weight,5248×1024,5373952,frozen,0
+8,PE-A-Frame Small,text_model.layers.21.mlp.Wo.weight,1024×2624,2686976,frozen,0
+8,PE-A-Frame Small,text_model.final_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.conv1.weight,64×1×7,448,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.conv1.bias,64,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit1.snake1.alpha,1×64×1,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit1.conv1.weight,64×64×7,28672,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit1.conv1.bias,64,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit1.snake2.alpha,1×64×1,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit1.conv2.weight,64×64×1,4096,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit1.conv2.bias,64,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit2.snake1.alpha,1×64×1,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit2.conv1.weight,64×64×7,28672,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit2.conv1.bias,64,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit2.snake2.alpha,1×64×1,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit2.conv2.weight,64×64×1,4096,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit2.conv2.bias,64,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit3.snake1.alpha,1×64×1,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit3.conv1.weight,64×64×7,28672,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit3.conv1.bias,64,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit3.snake2.alpha,1×64×1,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit3.conv2.weight,64×64×1,4096,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.res_unit3.conv2.bias,64,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.snake1.alpha,1×64×1,64,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.conv1.weight,128×64×4,32768,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.0.conv1.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit1.snake1.alpha,1×128×1,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit1.conv1.weight,128×128×7,114688,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit1.conv1.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit1.snake2.alpha,1×128×1,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit1.conv2.weight,128×128×1,16384,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit1.conv2.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit2.snake1.alpha,1×128×1,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit2.conv1.weight,128×128×7,114688,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit2.conv1.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit2.snake2.alpha,1×128×1,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit2.conv2.weight,128×128×1,16384,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit2.conv2.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit3.snake1.alpha,1×128×1,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit3.conv1.weight,128×128×7,114688,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit3.conv1.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit3.snake2.alpha,1×128×1,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit3.conv2.weight,128×128×1,16384,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.res_unit3.conv2.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.snake1.alpha,1×128×1,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.conv1.weight,256×128×16,524288,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.1.conv1.bias,256,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit1.snake1.alpha,1×256×1,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit1.conv1.weight,256×256×7,458752,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit1.conv1.bias,256,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit1.snake2.alpha,1×256×1,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit1.conv2.weight,256×256×1,65536,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit1.conv2.bias,256,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit2.snake1.alpha,1×256×1,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit2.conv1.weight,256×256×7,458752,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit2.conv1.bias,256,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit2.snake2.alpha,1×256×1,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit2.conv2.weight,256×256×1,65536,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit2.conv2.bias,256,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit3.snake1.alpha,1×256×1,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit3.conv1.weight,256×256×7,458752,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit3.conv1.bias,256,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit3.snake2.alpha,1×256×1,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit3.conv2.weight,256×256×1,65536,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.res_unit3.conv2.bias,256,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.snake1.alpha,1×256×1,256,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.conv1.weight,512×256×20,2621440,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.2.conv1.bias,512,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit1.snake1.alpha,1×512×1,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit1.conv1.weight,512×512×7,1835008,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit1.conv1.bias,512,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit1.snake2.alpha,1×512×1,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit1.conv2.weight,512×512×1,262144,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit1.conv2.bias,512,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit2.snake1.alpha,1×512×1,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit2.conv1.weight,512×512×7,1835008,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit2.conv1.bias,512,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit2.snake2.alpha,1×512×1,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit2.conv2.weight,512×512×1,262144,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit2.conv2.bias,512,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit3.snake1.alpha,1×512×1,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit3.conv1.weight,512×512×7,1835008,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit3.conv1.bias,512,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit3.snake2.alpha,1×512×1,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit3.conv2.weight,512×512×1,262144,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.res_unit3.conv2.bias,512,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.snake1.alpha,1×512×1,512,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.conv1.weight,1024×512×24,12582912,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.block.3.conv1.bias,1024,1024,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.snake1.alpha,1×1024×1,1024,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.conv2.weight,1024×1024×3,3145728,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.dac_encoder.conv2.bias,1024,1024,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.bottleneck.weight,128×1024×1,131072,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.bottleneck.bias,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.data_proj.weight,768×128,98304,frozen,0
+8,PE-A-Frame Small,audio_encoder.embedder.data_proj.bias,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.class_embedding,1×1×768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block1.groupnorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block1.groupnorm.bias,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block1.project.weight,768×768×3,1769472,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block1.project.bias,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block2.groupnorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block2.groupnorm.bias,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block2.project.weight,768×768×3,1769472,frozen,0
+8,PE-A-Frame Small,audio_encoder.patch_embedder.resnet_block.block2.project.bias,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.0.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.1.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.2.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.3.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.4.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.5.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.6.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.7.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.8.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.9.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.10.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.self_attn.q_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.self_attn.k_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.self_attn.v_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.self_attn.o_proj.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.self_attn.q_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.self_attn.k_norm.weight,128,128,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.mlp.gate_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.mlp.up_proj.weight,2048×768,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.mlp.down_proj.weight,768×2048,1572864,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.input_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.layers.11.post_attention_layernorm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.norm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_encoder.output.weight,768×768,589824,frozen,0
+8,PE-A-Frame Small,text_audio_head.layer_norm.weight,1024,1024,frozen,0
+8,PE-A-Frame Small,text_audio_head.layer_norm.bias,1024,1024,frozen,0
+8,PE-A-Frame Small,text_audio_head.proj.weight,1024×1024,1048576,frozen,0
+8,PE-A-Frame Small,audio_head.layer_norm.weight,768,768,frozen,0
+8,PE-A-Frame Small,audio_head.layer_norm.bias,768,768,frozen,0
+8,PE-A-Frame Small,audio_head.proj.weight,1024×768,786432,frozen,1
+9,CED-Mini,time_pos_embed,1×256×1×63,16128,frozen,0
+9,CED-Mini,freq_pos_embed,1×256×4×1,1024,frozen,0
+9,CED-Mini,init_bn.weight,64,64,frozen,0
+9,CED-Mini,init_bn.bias,64,64,frozen,0
+9,CED-Mini,patch_embed.proj.weight,256×1×16×16,65536,frozen,0
+9,CED-Mini,patch_embed.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.0.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.0.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.0.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.0.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.0.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.0.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.0.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.0.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.0.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.0.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.0.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.0.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.1.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.1.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.1.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.1.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.1.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.1.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.1.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.1.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.1.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.1.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.1.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.1.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.2.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.2.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.2.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.2.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.2.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.2.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.2.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.2.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.2.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.2.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.2.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.2.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.3.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.3.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.3.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.3.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.3.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.3.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.3.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.3.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.3.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.3.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.3.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.3.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.4.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.4.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.4.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.4.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.4.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.4.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.4.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.4.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.4.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.4.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.4.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.4.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.5.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.5.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.5.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.5.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.5.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.5.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.5.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.5.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.5.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.5.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.5.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.5.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.6.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.6.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.6.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.6.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.6.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.6.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.6.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.6.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.6.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.6.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.6.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.6.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.7.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.7.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.7.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.7.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.7.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.7.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.7.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.7.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.7.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.7.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.7.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.7.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.8.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.8.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.8.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.8.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.8.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.8.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.8.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.8.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.8.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.8.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.8.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.8.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.9.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.9.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.9.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.9.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.9.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.9.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.9.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.9.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.9.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.9.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.9.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.9.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.10.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.10.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.10.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.10.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.10.attn.proj.weight,256×256,65536,frozen,0
+9,CED-Mini,blocks.10.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.10.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.10.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.10.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.10.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.10.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.10.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,blocks.11.norm1.weight,256,256,frozen,0
+9,CED-Mini,blocks.11.norm1.bias,256,256,frozen,0
+9,CED-Mini,blocks.11.attn.qkv.weight,768×256,196608,frozen,0
+9,CED-Mini,blocks.11.attn.qkv.bias,768,768,frozen,0
+9,CED-Mini,blocks.11.attn.proj.weight,256×256,65536,frozen,1
+9,CED-Mini,blocks.11.attn.proj.bias,256,256,frozen,0
+9,CED-Mini,blocks.11.norm2.weight,256,256,frozen,0
+9,CED-Mini,blocks.11.norm2.bias,256,256,frozen,0
+9,CED-Mini,blocks.11.mlp.fc1.weight,1024×256,262144,frozen,0
+9,CED-Mini,blocks.11.mlp.fc1.bias,1024,1024,frozen,0
+9,CED-Mini,blocks.11.mlp.fc2.weight,256×1024,262144,frozen,0
+9,CED-Mini,blocks.11.mlp.fc2.bias,256,256,frozen,0
+9,CED-Mini,norm.weight,256,256,frozen,0
+9,CED-Mini,norm.bias,256,256,frozen,0
+10,ASiT Strong,model.asit.cls_token,1×1×768,768,frozen,0
+10,ASiT Strong,model.asit.pos_embed,1×297×768,228096,frozen,0
+10,ASiT Strong,model.asit.patch_embed.proj.weight,768×1×16×16,196608,frozen,0
+10,ASiT Strong,model.asit.patch_embed.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.0.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.0.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.0.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.0.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.0.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.0.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.0.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.0.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.0.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.0.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.0.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.0.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.1.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.1.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.1.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.1.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.1.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.1.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.1.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.1.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.1.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.1.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.1.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.1.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.2.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.2.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.2.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.2.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.2.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.2.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.2.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.2.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.2.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.2.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.2.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.2.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.3.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.3.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.3.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.3.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.3.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.3.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.3.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.3.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.3.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.3.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.3.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.3.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.4.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.4.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.4.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.4.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.4.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.4.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.4.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.4.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.4.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.4.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.4.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.4.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.5.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.5.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.5.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.5.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.5.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.5.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.5.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.5.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.5.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.5.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.5.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.5.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.6.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.6.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.6.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.6.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.6.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.6.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.6.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.6.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.6.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.6.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.6.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.6.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.7.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.7.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.7.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.7.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.7.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.7.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.7.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.7.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.7.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.7.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.7.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.7.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.8.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.8.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.8.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.8.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.8.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.8.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.8.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.8.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.8.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.8.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.8.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.8.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.9.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.9.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.9.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.9.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.9.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.9.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.9.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.9.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.9.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.9.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.9.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.9.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.10.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.10.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.10.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.10.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.10.attn.proj.weight,768×768,589824,frozen,0
+10,ASiT Strong,model.asit.blocks.10.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.10.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.10.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.10.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.10.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.10.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.10.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.11.norm1.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.11.norm1.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.11.attn.qkv.weight,2304×768,1769472,frozen,0
+10,ASiT Strong,model.asit.blocks.11.attn.qkv.bias,2304,2304,frozen,0
+10,ASiT Strong,model.asit.blocks.11.attn.proj.weight,768×768,589824,frozen,1
+10,ASiT Strong,model.asit.blocks.11.attn.proj.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.11.norm2.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.11.norm2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.blocks.11.mlp.fc1.weight,3072×768,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.11.mlp.fc1.bias,3072,3072,frozen,0
+10,ASiT Strong,model.asit.blocks.11.mlp.fc2.weight,768×3072,2359296,frozen,0
+10,ASiT Strong,model.asit.blocks.11.mlp.fc2.bias,768,768,frozen,0
+10,ASiT Strong,model.asit.norm.weight,768,768,frozen,0
+10,ASiT Strong,model.asit.norm.bias,768,768,frozen,0
+10,ASiT Strong,strong_head.weight,447×768,343296,frozen,0
+10,ASiT Strong,strong_head.bias,447,447,frozen,0
+10,ASiT Strong,weak_head.weight,447×768,343296,frozen,0
+10,ASiT Strong,weak_head.bias,447,447,frozen,0
+11,EAT-Base (static),model.extra_tokens,1×1×768,768,frozen,0
+11,EAT-Base (static),model.local_encoder.proj.weight,768×1×16×16,196608,frozen,0
+11,EAT-Base (static),model.local_encoder.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.fixed_positional_encoder.positions,1×6144×768,4718592,frozen,0
+11,EAT-Base (static),model.pre_norm.weight,768,768,frozen,0
+11,EAT-Base (static),model.pre_norm.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.0.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.0.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.0.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.0.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.0.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.0.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.0.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.0.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.0.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.0.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.0.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.0.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.1.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.1.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.1.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.1.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.1.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.1.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.1.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.1.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.1.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.1.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.1.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.1.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.2.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.2.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.2.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.2.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.2.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.2.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.2.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.2.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.2.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.2.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.2.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.2.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.3.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.3.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.3.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.3.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.3.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.3.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.3.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.3.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.3.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.3.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.3.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.3.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.4.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.4.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.4.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.4.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.4.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.4.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.4.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.4.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.4.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.4.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.4.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.4.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.5.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.5.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.5.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.5.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.5.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.5.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.5.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.5.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.5.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.5.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.5.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.5.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.6.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.6.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.6.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.6.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.6.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.6.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.6.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.6.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.6.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.6.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.6.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.6.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.7.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.7.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.7.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.7.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.7.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.7.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.7.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.7.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.7.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.7.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.7.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.7.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.8.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.8.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.8.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.8.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.8.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.8.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.8.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.8.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.8.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.8.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.8.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.8.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.9.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.9.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.9.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.9.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.9.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.9.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.9.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.9.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.9.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.9.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.9.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.9.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.10.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.10.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.10.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.10.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.10.attn.proj.weight,768×768,589824,frozen,0
+11,EAT-Base (static),model.blocks.10.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.10.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.10.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.10.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.10.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.10.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.10.mlp.fc2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.11.norm1.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.11.norm1.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.11.attn.qkv.weight,2304×768,1769472,frozen,0
+11,EAT-Base (static),model.blocks.11.attn.qkv.bias,2304,2304,frozen,0
+11,EAT-Base (static),model.blocks.11.attn.proj.weight,768×768,589824,frozen,1
+11,EAT-Base (static),model.blocks.11.attn.proj.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.11.norm2.weight,768,768,frozen,0
+11,EAT-Base (static),model.blocks.11.norm2.bias,768,768,frozen,0
+11,EAT-Base (static),model.blocks.11.mlp.fc1.weight,3072×768,2359296,frozen,0
+11,EAT-Base (static),model.blocks.11.mlp.fc1.bias,3072,3072,frozen,0
+11,EAT-Base (static),model.blocks.11.mlp.fc2.weight,768×3072,2359296,frozen,0
+11,EAT-Base (static),model.blocks.11.mlp.fc2.bias,768,768,frozen,0

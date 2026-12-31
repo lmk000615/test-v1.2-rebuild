@@ -33,6 +33,7 @@
 !/v23/*.py
 !/v23/requirements.txt
 !/v23/models.json
+!/v23/layers.csv
 !/v23/plans.json
 !/v23/*.html
 !/v23/pack/

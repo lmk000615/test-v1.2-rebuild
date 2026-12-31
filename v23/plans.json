@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "name": "ATST-Frame Strong",
+    "architecture": [
+      "16 kHz · log-Mel",
+      "256 → 768 帧投影",
+      "12 块 ATST · norm_frame",
+      "100 × 768"
+    ],
+    "rank": 16,
+    "lr": 0.0004,
+    "steps": 240,
+    "focus": "保留起止与间隔，检查多鸣边界",
+    "thaw": "最后一块注意力输出",
+    "suffix": "atst.blocks.11.attn.proj"
+  },
+  {
+    "id": 2,
+    "name": "EfficientSED fmn10 + TF256",
+    "architecture": [
+      "16 kHz · Mel",
+      "FrameMN · 960 → 256",
+      "2 层门控时序注意力",
+      "100 × 256"
+    ],
+    "rank": 8,
+    "lr": 0.0007,
+    "steps": 240,
+    "focus": "移动端主候选，控制小模型漂移",
+    "thaw": "第二层时序注意力输出",
+    "suffix": "seq_model.1.layers.1.0.to_out.0"
+  },
+  {
+    "id": 3,
+    "name": "BEATs Strong",
+    "architecture": [
+      "Kaldi 频谱",
+      "16×16 · 512 → 768",
+      "12 层相对位置注意力 · 池化",
+      "100 × 768"
+    ],
+    "rank": 8,
+    "lr": 0.0003,
+    "steps": 240,
+    "focus": "检查相近音色和不同节律是否分离",
+    "thaw": "最后一层 V 投影",
+    "suffix": "encoder.layers.11.self_attn.v_proj"
+  },
+  {
+    "id": 4,
+    "name": "Dasheng-Base",
+    "architecture": [
+      "64 带频谱",
+      "64×4 全频块",
+      "12 块 Transformer",
+      "100 × 768"
+    ],
+    "rank": 16,
+    "lr": 0.0004,
+    "steps": 240,
+    "focus": "检查高频音高与跨环境稳定性",
+    "thaw": "最后一块注意力输出",
+    "suffix": "encoder.blocks.11.attn.proj"
+  },
+  {
+    "id": 5,
+    "name": "fPaSST Strong",
+    "architecture": [
+      "Mel · 时频前端",
+      "16 通道 · 128×2 投影",
+      "双特殊标记 · 12 块注意力",
+      "100 × 768"
+    ],
+    "rank": 8,
+    "lr": 0.00035,
+    "steps": 240,
+    "focus": "保留短促瞬态，避免丢掉单鸣",
+    "thaw": "最后一块注意力输出",
+    "suffix": "blocks.11.attn.proj"
+  },
+  {
+    "id": 6,
+    "name": "M2D Strong",
+    "architecture": [
+      "80 带频谱",
+      "16×16 时频块",
+      "12 块 · 5 频带拼接 · 插值",
+      "100 × 3840"
+    ],
+    "rank": 4,
+    "lr": 0.00025,
+    "steps": 240,
+    "focus": "约束频带维数带来的过拟合",
+    "thaw": "拼接前末块注意力输出",
+    "suffix": "backbone.blocks.11.attn.proj"
+  },
+  {
+    "id": 7,
+    "name": "BEST-RQ-2.2 Base · 2M",
+    "architecture": [
+      "128 带频谱",
+      "多级卷积压频",
+      "12 块 RoPE · 原生单相",
+      "51 × 768"
+    ],
+    "rank": 8,
+    "lr": 0.00035,
+    "steps": 240,
+    "focus": "按原生帧数处理，观察短鸣遗漏",
+    "thaw": "最后一块注意力输出",
+    "suffix": "adapter.encoder.blocks.11.attn.proj"
+  },
+  {
+    "id": 8,
+    "name": "PE-A-Frame Small",
+    "architecture": [
+      "16 → 48 kHz",
+      "波形编码 · 残差分块",
+      "音频 Transformer · 768 → 1024",
+      "100 × 1024"
+    ],
+    "rank": 8,
+    "lr": 0.00025,
+    "steps": 240,
+    "focus": "只走音频支路，作为高成本参考",
+    "thaw": "音频投影层",
+    "suffix": "audio_head.proj"
+  },
+  {
+    "id": 9,
+    "name": "CED-Mini",
+    "architecture": [
+      "64 带频谱",
+      "16×16 时频块",
+      "12 块 · 四频带均值",
+      "25 × 256"
+    ],
+    "rank": 8,
+    "lr": 0.0006,
+    "steps": 240,
+    "focus": "端侧低成本候选，检查短音时间量化",
+    "thaw": "末块注意力输出",
+    "suffix": "blocks.11.attn.proj"
+  },
+  {
+    "id": 10,
+    "name": "ASiT Strong",
+    "architecture": [
+      "Kaldi 频谱",
+      "16×16 时频块",
+      "12 块 · 位置插值 · 池化",
+      "100 × 768"
+    ],
+    "rank": 8,
+    "lr": 0.0003,
+    "steps": 240,
+    "focus": "检查相似频谱不同节奏的错配",
+    "thaw": "最后一块注意力输出",
+    "suffix": "blocks.11.attn.proj"
+  },
+  {
+    "id": 11,
+    "name": "EAT-Base · epoch 30",
+    "architecture": [
+      "Kaldi · 128 带",
+      "16×16 · 8 个频带",
+      "12 块 · 去额外标记 · 频均值",
+      "25 × 768"
+    ],
+    "rank": 16,
+    "lr": 0.0004,
+    "steps": 240,
+    "focus": "预训练表征对照，保留局部顺序",
+    "thaw": "最后一块注意力输出",
+    "suffix": "blocks.11.attn.proj"
+  }
+]
