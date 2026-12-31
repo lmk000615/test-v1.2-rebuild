@@ -28,3 +28,13 @@
 !/v21/engineering/
 !/v21/engineering/*.py
 !/v21/engineering/RELEASE.md
+!/v23/
+!/v23/*.md
+!/v23/*.py
+!/v23/requirements.txt
+!/v23/models.json
+!/v23/plans.json
+!/v23/*.html
+!/v23/pack/
+!/v23/pack/index.json
+!/v23/pack/data-*.enc
